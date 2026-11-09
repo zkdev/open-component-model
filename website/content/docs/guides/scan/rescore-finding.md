@@ -19,7 +19,7 @@ Rescore a security finding in ODG to reflect your organization's specific risk c
 
 ## Prerequisites
 
-- [ODG installed and running]({{< relref "docs/guides/scan/setup-odg-with-kind.md" >}})
+- [ODG installed and running]({{< relref "docs/guides/scan/setup-component-scanning.md" >}})
 - [A component scan with findings]({{< relref "docs/guides/scan/scan-component-version.md" >}})
 - Understanding of your organization's risk tolerance
 

@@ -1,5 +1,5 @@
 ---
-title: "Setup ODG with KinD"
+title: "Setup Component Scanning"
 description: "Install and configure Open Delivery Gear (ODG) in a local Kubernetes cluster using KinD for component scanning."
 weight: 10
 toc: true

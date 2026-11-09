@@ -19,7 +19,7 @@ Scan an OCM component version using Open Delivery Gear (ODG) to identify securit
 
 ## Prerequisites
 
-- [ODG installed and running]({{< relref "docs/guides/scan/setup-odg-with-kind.md" >}})
+- [ODG installed and running]({{< relref "docs/guides/scan/setup-component-scanning.md" >}})
 - An OCM component version to scan
 - Access to the component repository
 
